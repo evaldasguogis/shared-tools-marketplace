@@ -1,0 +1,22 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / tooling
+*.swp
+*~
+.vscode/
+
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+cmake-build-*/
+atlassian-ide-plugin.xml
+
+# Personal scratch notes (e.g. CLAUDE.local.md, notes.local.md) — not shared
+*.local.md

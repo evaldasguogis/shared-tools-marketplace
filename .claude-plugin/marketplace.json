@@ -1,0 +1,12 @@
+{
+  "name": "shared-tools",
+  "owner": { "name": "meshIQ" },
+  "plugins": [
+    {
+      "name": "gh-workflow",
+      "source": "./plugins/gh-workflow",
+      "description": "Tiny gh-CLI skills for everyday PR/branch housekeeping (my-prs, review-queue, stale-branches). Stack-agnostic.",
+      "version": "1.0.0"
+    }
+  ]
+}

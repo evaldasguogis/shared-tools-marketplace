@@ -1,0 +1,9 @@
+# Normalize line endings: store as LF in the repo, regardless of OS.
+* text=auto eol=lf
+
+# Be explicit for the file types this repo actually contains.
+*.md   text
+*.json text
+*.sh   text eol=lf
+
+# Shell scripts must stay LF even when checked out on Windows.

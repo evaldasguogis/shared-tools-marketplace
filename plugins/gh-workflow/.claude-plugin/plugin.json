@@ -1,0 +1,7 @@
+{
+  "name": "gh-workflow",
+  "displayName": "GitHub Workflow Helpers",
+  "version": "1.0.0",
+  "description": "Tiny gh-CLI skills for everyday PR/branch housekeeping. Stack-agnostic.",
+  "author": { "name": "meshIQ" }
+}
